@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Vault</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+    <h1 class="heading">Welcome to Task Vault</h1>
+    <div class="main-div">
+        <div class="dashboard">
+            <div class="create-task">
+                <form class="form" action="/create" method="post">
+                    <input type="text" placeholder="Task Title here..." class="input-fields" name="title">
+                    <input type="text" placeholder="Task Details here..." class="input-fields" name="details">
+                    <button type="submit" id="create-task-btn">Create Task</button>
+                </form>
+            </div>
+            <h2>Your Tasks</h2>
+            <div class="task-list">
+                <% if (files.length>0){ %>
+                    <% files.forEach(function(val){ %>
+                        <div class="task-card">
+                            <h3 class="task-title">
+                                <%= val %>
+                            </h3>
+                            <p class="task-details"></p>
+                            <a href="/view/<%= val %>" class="task-btn">View Task</a>
+                            <a href="/edit/<%= val %>" class="task-btn edit-btn">Edit</a>
+                            <form action="/delete/<%= val %>" method="POST" style="display:inline;">
+                                <button type="submit" class="task-btn delete-btn">Delete</button>
+                            </form>
+                        </div>
+                        <% }) %>
+                            <% } else { %>
+                                <h3 class="text-zinc-600">No Tasks yet</h3>
+                                <% } %>
+            </div>
+
+
+        </div>
+    </div>
+    </div>
+    </div>
+    <script src="javascripts/script.js">
+    </script>
+</body>
+
+</html>

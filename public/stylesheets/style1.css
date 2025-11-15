@@ -1,0 +1,108 @@
+body {
+  background-color: rgb(3, 6, 24);
+  font-family: "Inter", "Poppins", "Roboto", sans-serif;
+  color: #e5e5e5;
+  line-height: 1.6;
+}
+#back-home {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  margin: 1.2rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(135deg, #2e97a5, #8d701f);
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 6px 18px rgb(85, 49, 168);
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+#back-home:hover {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(135deg, #8a3c3c, #8f345b);
+  box-shadow: 0 10px 25px rgba(255, 228, 107, 0.55);
+}
+#back-home:active {
+  transform: scale(0.98);
+  box-shadow: 0 40px 120px rgba(255, 186, 107, 0.705);
+}
+#content {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 4rem;
+  background: rgba(39, 30, 30, 0.75);
+  border-radius: 1rem;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  max-width: 800px;
+  margin: 3rem auto;
+  color: #fff;
+}
+#content h3 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #f6f549;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #f6f549, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#title-content h3 {
+  max-height: 10px;
+}
+#content p {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: #e0e0e0;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  padding: 0.2rem 0;
+}
+#content textarea {
+  width: 100%;
+  min-height: 200px;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  resize: vertical;
+  outline: none;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+#content textarea:focus {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 0 3px rgba(255, 118, 118, 0.5);
+}
+#content .task-btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  color: #fff;
+  background: linear-gradient(135deg, #a3213d, #806a09);
+  border-radius: 0.7rem;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 5px 15px rgba(59, 130, 246, 0.4);
+  transition: 0.3s;
+}
+#content .task-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.6);
+}

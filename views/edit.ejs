@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="/stylesheets/style1.css">
+</head>
+
+<body>
+    <div id="view">
+        <a id="back-home" href="/">Go back to Home</a>
+        <div id="content">
+            <h3>Edit: <%= filename %>
+            </h3>
+            <form action="/edit/<%= filename %>" method="POST">
+                <textarea name="details" style="width:100%; padding:1rem;"><%= filedata %></textarea>
+                <br>
+                <button type="submit" class="task-btn">Save Changes</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
